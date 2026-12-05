@@ -1,5 +1,9 @@
+
 .venv
 .git
+.vscode
 __pycache__
 *.pyc
-.vscode
+**/.terraform
+**/*.tfstate
+**/*.tfstate.*
