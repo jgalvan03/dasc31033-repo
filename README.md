@@ -108,3 +108,14 @@ A Dockerfile is included to facilitate containerization of the Flask application
 
 This project implements the creation of a lightweight web application, visualization of environmental data, use of version control, Docker for containerization and use of Terraform to manage infrastructure as code.
 
+## Live Application
+
+The Environmental Data Explorer was successfully deployed to Microsoft Azure using Azure Container Apps.
+
+**Live URL:** https://environmental-dashboard.victoriousground-daaa820c.westus2.azurecontainerapps.io
+
+**Deployment Region:** West US 2
+
+**Container Platform:** Azure Container Apps
+
+**Container Registry:** Azure Container Registry
